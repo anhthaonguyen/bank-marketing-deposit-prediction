@@ -1,5 +1,9 @@
 # bank-marketing-deposit-prediction
 # 🏦 Bank Marketing Term Deposit Analytics & Predictive Modeling System
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
 
 ## 📌 Giới thiệu dự án
 
@@ -33,7 +37,8 @@ Quy trình triển khai dự án được tổ chức qua 7 bước chính:
 ## 🎯 Các tính năng nổi bật
 
 * **Khám phá & Trực quan hóa dữ liệu (EDA & Dashboards):** Phân tích toàn diện 11.162 khách hàng qua các góc nhìn tổng quan chiến dịch (*Overview*), phân tích khách hàng (*Clients*) và hiệu quả chiến dịch (*Campaign*) theo thời gian, vòng đời tài chính, tần suất gọi và thời lượng cuộc gọi.
-
+* **Xem dashboard tại đây**: [Xem Dashboard tại đây](https://public.tableau.com/app/profile/nguy.n.th.th.o4152/viz/Nhm5_25_1_49K29_2/Story1)
+![Dashboard Tổng quan](assets/Dashboard%20T%E1%BB%95ng%20Quan.jpg)
 
 * **Phân khúc khách hàng hỗn hợp (K-Prototypes Clustering):** Phân chia khách hàng thành $k = 5$ cụm từ dữ liệu kết hợp cả biến số và biến phân loại, làm rõ sự khác biệt về tỷ lệ chuyển đổi (từ 31,5% đến 65,9%).
 
